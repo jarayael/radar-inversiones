@@ -57,4 +57,4 @@ La skill no pide montos, ingresos, saldos ni claves. El reparto de la cartera se
 
 ## Autor
 
-Joaquin Araya Landaeta - Estudiante de Ingeniería Informatica
+Joaquin Araya Landaeta - Estudiante de Ingeniería Informática
